@@ -1,0 +1,15 @@
+Dhampir is a free, unofficial fan mod by AthbiStudio. It is not affiliated with, or endorsed by, any of the owners named here.
+
+V Rising and everything in it belong to Stunlock Studios.
+
+Vampire Hunter D and its characters belong to Hideyuki Kikuchi, Yoshitaka Amano and their respective owners.
+The files in the folder "model" (skeleton, base motions and textures) come from the PlayStation game Vampire Hunter D and belong
+to its owners. The licence of this mod does not cover them.
+
+Fonts, under the SIL Open Font License 1.1 (the licences are in talk/font):
+  Amiri, (c) 2010-2022 The Amiri Project Authors
+  Shippori Mincho, (c) 2021 The Shippori Mincho Project Authors
+
+The body under D's clothes was shaped from the MakeHuman base mesh (MPFB), which is in the public domain (CC0).
+
+Needed, and not included: BepInEx, under the LGPL 2.1.
