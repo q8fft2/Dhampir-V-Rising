@@ -17,7 +17,7 @@
 
 ## トレーラー
 
-<p align="center"><a href="media/trailer.mp4"><img src="media/trailer.webp" alt="トレーラー" width="100%"></a><br><sub>すべてゲーム内で撮影しました。この画像に音はありません。クリックすると音声付きの動画が開きます。</sub></p>
+<p align="center"><a href="https://github.com/q8fft2/Dhampir-V-Rising/raw/main/media/trailer.mp4"><img src="media/trailer.webp" alt="トレーラー" width="100%"></a><br><sub>すべてゲーム内で撮影しました。この画像に音はありません。クリックすると、音声付きの動画(10 MB)をダウンロードできます。</sub></p>
 
 ## 街道で待つもの
 

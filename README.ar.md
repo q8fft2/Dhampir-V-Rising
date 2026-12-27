@@ -19,7 +19,7 @@
 
 ## الإعلان
 
-<p align="center"><a href="media/trailer.mp4"><img src="media/trailer.webp" alt="الإعلان" width="100%"></a><br><sub>صُوّر كله من داخل اللعبة. هذه الصورة بلا صوت، انقر عليها لمشاهدة الفيديو بالصوت.</sub></p>
+<p align="center"><a href="https://github.com/q8fft2/Dhampir-V-Rising/raw/main/media/trailer.mp4"><img src="media/trailer.webp" alt="الإعلان" width="100%"></a><br><sub>صُوّر كله من داخل اللعبة. هذه الصورة بلا صوت، انقر عليها لتنزيل الفيديو بالصوت (10 ميغابايت).</sub></p>
 
 ## ما ينتظرك على الطريق
 
