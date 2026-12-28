@@ -16,8 +16,7 @@ From dusk until morning a hunter in black walks the old roads. He does not come 
 **Dhampir** is a free, unofficial fan mod for V Rising, by [AthbiStudio](https://athbistudio.pages.dev).
 
 ## Trailer
-
-<p align="center"><a href="https://github.com/q8fft2/Dhampir-V-Rising/raw/main/media/trailer.mp4"><img src="media/trailer.webp" alt="The trailer" width="100%"></a><br><sub>Recorded in the game itself. This picture is silent: click it to download the video with sound (10 MB).</sub></p>
+https://github.com/user-attachments/assets/4792964e-0980-43be-88f5-253fdc50a982
 
 ## What waits on the road
 
