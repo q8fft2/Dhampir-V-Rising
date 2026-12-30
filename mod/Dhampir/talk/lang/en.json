@@ -1,0 +1,435 @@
+{
+ "name": "English",
+ "voice": true,
+ "italic": true,
+ "size": 34,
+ "names": {
+  "D": "D",
+  "L": "THE LEFT HAND"
+ },
+ "texts": {
+  "page": "No house of Vardoran knows him, and no order sent him. He hunts vampires, and half of the blood in him is theirs.\n\nFrom dusk until morning he walks the old roads, and he draws on no one who lets him pass. The few who stood before him and lived agree on two things: he hardly spoke, and something else did.",
+  "words": "Subtitles",
+  "words.about": "The language of D's words on the screen. The voices stay Japanese.",
+  "auto": "Automatic",
+  "off": "Off",
+  "by": "Developed by AthbiStudio",
+  "site": "Official website",
+  "x": "X",
+  "youtube": "YouTube",
+  "open": "Open",
+  "support": "Support AthbiStudio",
+  "support.about": "If you would like to support the work of AthbiStudio. This mod is free, and nothing in it is held back.",
+  "rights": "Free, unofficial fan mod by AthbiStudio. V Rising belongs to Stunlock Studios, and Vampire Hunter D to its owners. Neither has endorsed it."
+ },
+ "lines": {
+  "look.first.1": {
+   "text": "Look, D. One of the Nobility... walking. On its own feet."
+  },
+  "look.snack.1": {
+   "text": "Well, well. Is that a vampire... or a midnight snack?"
+  },
+  "look.crown.1": {
+   "text": "Splendid. He's put on their king's clothes, and now he thinks they fit."
+  },
+  "look.wardrobe.1": {
+   "text": "Did he slay Dracula... or inherit the wardrobe?"
+  },
+  "look.regicide.1": {
+   "text": "So you killed the king of the vampires. Congratulations. And what does that make you?"
+  },
+  "look.important.1": {
+   "text": "Careful, D. I believe that's somebody very important."
+  },
+  "look.important.2": {
+   "text": "...Who?"
+  },
+  "look.sword.1": {
+   "text": "Beautiful sword. Does it come with anyone who can use it?"
+  },
+  "look.four.1": {
+   "text": "Four against one? They must have heard of you."
+  },
+  "look.colleague.1": {
+   "text": "Ah. He's beaten a hunter before. I think he thinks it's his trade now."
+  },
+  "look.fond.1": {
+   "text": "You know, D, I'm growing fond of this one."
+  },
+  "look.fond.2": {
+   "text": "Why?"
+  },
+  "look.fond.3": {
+   "text": "Persistence. He has nothing else."
+  },
+  "look.census.1": {
+   "text": "You came to hunt vampires here? That's not a job. That's a census."
+  },
+  "look.weight.1": {
+   "text": "A land where everyone is a vampire. We should charge by weight."
+  },
+  "look.horse.1": {
+   "text": "That one's a vampire. That one's a vampire. The horse is a vampire."
+  },
+  "look.horse.2": {
+   "text": "Quiet."
+  },
+  "look.stare.1": {
+   "text": "He doesn't look away. ...Never learned fear, or forgot it."
+  },
+  "look.retinue.1": {
+   "text": "Brought his servants. All eternity to grow up in, and still he can't go out alone."
+  },
+  "look.starved.1": {
+   "text": "Mind yourself. Those are hungry eyes. The fangs come before the pride."
+  },
+  "look.scent.1": {
+   "text": "Such fine blood on him. I won't ask whose."
+  },
+  "look.grudge.1": {
+   "text": "We remember last time. I, for one, hold grudges."
+  },
+  "look.grudge.2": {
+   "text": "It's done."
+  },
+  "look.manners.1": {
+   "text": "Oh, look. It's the one with manners."
+  },
+  "look.redmoon.1": {
+   "text": "Red moon. You feel it too, D. In the half you don't discuss."
+  },
+  "look.redmoon.2": {
+   "text": "...You're imagining things."
+  },
+  "look.barehanded.1": {
+   "text": "Bare hands. ...Perhaps he's only just got up."
+  },
+  "spare.wise.1": {
+   "text": "Smart. He only follows the ones who don't step back."
+  },
+  "spare.trade.1": {
+   "text": "Go home."
+  },
+  "spare.trade.2": {
+   "text": "He's letting you go. It's terrible for business."
+  },
+  "spare.someday.1": {
+   "text": "D. That one will hunt people too, some day."
+  },
+  "spare.someday.2": {
+   "text": "Then I'll come back."
+  },
+  "spare.hungry.1": {
+   "text": "I'm hungry."
+  },
+  "spare.hungry.2": {
+   "text": "Endure it."
+  },
+  "quit.seeking.1": {
+   "text": "Wasn't he the one who came looking for us?"
+  },
+  "quit.seeking.2": {
+   "text": "Let him go."
+  },
+  "quit.alive.1": {
+   "text": "Running is a skill too. Everyone still alive knows it."
+  },
+  "wings.new.1": {
+   "text": "Wings. How original. I have never seen a vampire do that before."
+  },
+  "wings.wind.1": {
+   "text": "Good wind tonight. I might have preferred being a wing."
+  },
+  "form.toad.1": {
+   "text": "...D. The nobleman has turned into a toad."
+  },
+  "form.toad.2": {
+   "text": "Don't look."
+  },
+  "form.rat.1": {
+   "text": "Eight hundred years asleep, and the dream was... a rat."
+  },
+  "form.human.1": {
+   "text": "A good disguise. I wonder if he misses it."
+  },
+  "form.wolf.1": {
+   "text": "A wolf. While he runs he's only an animal. He looks happy."
+  },
+  "form.bear.1": {
+   "text": "A bear. Done hibernating, then. All eight hundred winters of it."
+  },
+  "unhorsed.horse.1": {
+   "text": "The horse made the right decision."
+  },
+  "feed.manners.1": {
+   "text": "At least they have table manners. No napkin, mind."
+  },
+  "feed.name.1": {
+   "text": "...That one had a name, I suppose."
+  },
+  "feed.name.2": {
+   "text": "...We're leaving."
+  },
+  "shade.tree.1": {
+   "text": "The lord of darkness... at the mercy of a tree."
+  },
+  "fishing.long.1": {
+   "text": "A vampire. Fishing. Live long enough and you see everything."
+  },
+  "fishing.water.1": {
+   "text": "You should try it, D."
+  },
+  "fishing.water.2": {
+   "text": "I don't care for water."
+  },
+  "gesture.dance.1": {
+   "text": "He's dancing. Don't meet his eyes, D. He'll ask you."
+  },
+  "gesture.taunt.1": {
+   "text": "Taunting. A fellow tried that a hundred years ago. I can show you the grave."
+  },
+  "gesture.laugh.1": {
+   "text": "Laughing. I've known so many of them who laughed alone."
+  },
+  "gesture.surrender.1": {
+   "text": "Giving up? How dull."
+  },
+  "gesture.surrender.2": {
+   "text": "It's enough."
+  },
+  "bow.first.1": {
+   "text": "Well. How many years since you last returned a bow?"
+  },
+  "bow.night.1": {
+   "text": "A courtesy for a courtesy. Not a bad night."
+  },
+  "follow.stray.1": {
+   "text": "He's still following. Did we pick up a stray?"
+  },
+  "follow.stray.2": {
+   "text": "Leave him."
+  },
+  "follow.lost.1": {
+   "text": "Nowhere to go, perhaps. Like someone else I know."
+  },
+  "danger.blood.1": {
+   "text": "Wait, D. There's something ahead. Old blood."
+  },
+  "danger.voice.1": {
+   "text": "Strange. In that one's blood there's somebody else's voice."
+  },
+  "danger.voice.2": {
+   "text": "...Don't listen to it."
+  },
+  "simon.half.1": {
+   "text": "That's a whip. D... that man won't know how to spare only half of you."
+  },
+  "simon.hired.1": {
+   "text": "Look at that. He wants to hire us for his problems. Without paying."
+  },
+  "castle.ego.1": {
+   "text": "All this stone, all these statues. Somebody was very fond of himself."
+  },
+  "castle.ego.2": {
+   "text": "Silence."
+  },
+  "castle.garden.1": {
+   "text": "Only the garden has been kept. For whose return, I wonder."
+  },
+  "castle.name.1": {
+   "text": "Dracula, is it. D, to you that name is—"
+  },
+  "castle.name.2": {
+   "text": "Don't."
+  },
+  "road.firewood.1": {
+   "text": "Did you see that, D? A nobleman. Chopping his own firewood."
+  },
+  "road.firewood.2": {
+   "text": "...Yes."
+  },
+  "road.firewood.3": {
+   "text": "The end of the world. ...Or the start of one."
+  },
+  "road.rising.1": {
+   "text": "These ones aren't dying out, D. They're only getting started."
+  },
+  "road.rising.2": {
+   "text": "That's why I came."
+  },
+  "road.rest.1": {
+   "text": "D. Rest a while."
+  },
+  "road.rest.2": {
+   "text": "I'm not tired."
+  },
+  "road.rest.3": {
+   "text": "Not you. Me."
+  },
+  "road.stars.1": {
+   "text": "The stars are arranged a little differently here."
+  },
+  "road.stars.2": {
+   "text": "...We've come a long way."
+  },
+  "road.dust.1": {
+   "text": "Eight hundred years of eating dust. And the first thing they do on waking is choose a carpet."
+  },
+  "road.guests.1": {
+   "text": "Nobles, humans. Guests, all of them, and guests leave. Nobody's told them here."
+  },
+  "road.silver.1": {
+   "text": "The people here mint their money in silver. Every purse a charm. Clever."
+  },
+  "road.hand.1": {
+   "text": "I hear there's something here calling itself the Hand of Dracula. If you're going to be a hand, at least have some conversation."
+  },
+  "road.nightfall.1": {
+   "text": "They say there's a general here whose own sword ate his mind."
+  },
+  "road.nightfall.2": {
+   "text": "...Don't worry. I'm far too busy."
+  },
+  "road.mirror.1": {
+   "text": "I'm told mirrors are in fashion in their castles. ...Showing whom?"
+  },
+  "dawn.hurry.1": {
+   "text": "Nearly dawn. ...About time for them all to run."
+  },
+  "dawn.eyes.1": {
+   "text": "It's a little bright for you."
+  },
+  "dawn.eyes.2": {
+   "text": "I'm used to it."
+  },
+  "pull.come.1": {
+   "text": "Come here. He's shy."
+  },
+  "pull.turn.1": {
+   "text": "My turn. Mind the hat."
+  },
+  "pull.taste.1": {
+   "text": "Say aah."
+  },
+  "half.walk.1": {
+   "text": "He's stopped walking. That's new."
+  },
+  "half.free.1": {
+   "text": "He does this for free, you know. I've complained."
+  },
+  "low.blood.1": {
+   "text": "No, D! Don't let the blood take you!"
+  },
+  "low.blood.2": {
+   "text": "...I know."
+  },
+  "low.family.1": {
+   "text": "Oh, now you've met the other half of the family."
+  },
+  "low.family.2": {
+   "text": "Enough."
+  },
+  "half.face.1": {
+   "text": "Relax. He always looks like that when he's losing. And when he's winning."
+  },
+  "won.sleep.1": {
+   "text": "Rest."
+  },
+  "won.sleep.2": {
+   "text": "Next time, stay in the coffin."
+  },
+  "won.close.1": {
+   "text": "That one... was close."
+  },
+  "won.close.2": {
+   "text": "...Yes."
+  },
+  "won.map.1": {
+   "text": "One down. The rest of the map to go."
+  },
+  "won.road.1": {
+   "text": "Don't take it personally. You were alphabetical."
+  },
+  "won.again.1": {
+   "text": "See you soon. You will be back, won't you?"
+  },
+  "felled.rise.1": {
+   "text": "...Get up, D. This isn't where you end."
+  },
+  "felled.care.1": {
+   "text": "Honestly. The trouble you put me to."
+  },
+  "vigil.rooms.1": {
+   "text": "Five hundred rooms. And in the end he sleeps in a box."
+  },
+  "vigil.asked.1": {
+   "text": "Shh. He's asleep. No, he won't strike a sleeping man. I've asked."
+  },
+  "vigil.hobby.1": {
+   "text": "We walked all night to watch a vampire sleep. We need a hobby."
+  },
+  "vigil.snore.1": {
+   "text": "He's snoring."
+  },
+  "vigil.snore.2": {
+   "text": "They don't breathe."
+  },
+  "vigil.snore.3": {
+   "text": "Well, this one's making an effort."
+  },
+  "vigil.dream.1": {
+   "text": "Do they dream, I wonder."
+  },
+  "vigil.dream.2": {
+   "text": "...They do."
+  },
+  "woken.evening.1": {
+   "text": "Good evening. We'd come in, but nobody asked us."
+  },
+  "woken.out.1": {
+   "text": "Don't get up. ...Well. Too late."
+  },
+  "woken.out.2": {
+   "text": "Outside."
+  },
+  "line.doors.1": {
+   "text": "The terrible creatures of the night... hiding behind their doors."
+  },
+  "line.invite.1": {
+   "text": "He won't cross. Half of him needs an invitation."
+  },
+  "line.patience.1": {
+   "text": "Go on, hide. He can stand there longer than you can live. And you can live."
+  },
+  "line.decor.1": {
+   "text": "Lovely castle. Who decorated it, a funeral?"
+  },
+  "line.pulse.1": {
+   "text": "This castle has a pulse. What are they feeding it in there?"
+  },
+  "line.cells.1": {
+   "text": "There are voices in the cellar."
+  },
+  "line.cells.2": {
+   "text": "...I hear them."
+  },
+  "region.farbane.1": {
+   "text": "This is the forest where people throw away other people. I've known kinder vampires."
+  },
+  "region.dunley.1": {
+   "text": "Peaceful fields. Nobody's told the farmers whose capital they're ploughing."
+  },
+  "region.silver.1": {
+   "text": "Holy light and hills of silver. I don't believe we're expected."
+  },
+  "region.gloomrot.1": {
+   "text": "Lightning and poison. Smell that, D? Just like home."
+  },
+  "region.cursed.1": {
+   "text": "This fog gets inside the head. Don't forget your name, D. ...Such as it is."
+  },
+  "region.mortium.1": {
+   "text": "Here. This is where it rained blood."
+  }
+ }
+}

@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>Dhampir</AssemblyName>
+    <Version>1.0.0</Version>
+    <Company>AthbiStudio</Company>
+    <Authors>AthbiStudio</Authors>
+    <Product>Dhampir</Product>
+    <Copyright>© 2026 AthbiStudio. All rights reserved.</Copyright>
+    <Description>D walks the roads of Vardoran. A free, unofficial fan mod.</Description>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <DebugType>none</DebugType>
+    <DefineConstants Condition="'$(Ship)' != 'true'">$(DefineConstants);BENCH</DefineConstants>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Nullable>disable</Nullable>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <Bep>$(ServerRoot)\BepInEx</Bep>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(Bep)\core\BepInEx.Core.dll;$(Bep)\core\BepInEx.Unity.IL2CPP.dll;$(Bep)\core\0Harmony.dll;$(Bep)\core\Il2CppInterop.Runtime.dll;$(Bep)\core\Il2CppInterop.Common.dll" Private="false" />
+    <Reference Include="$(Bep)\interop\*.dll" Private="false" />
+  </ItemGroup>
+  <ItemGroup>
+    <Talk Include="talk\**\*" />
+  </ItemGroup>
+  <!-- For a player: nothing of the bench is compiled in, and what nothing leads to is taken out. tools/release/pack.ps1 -->
+  <Target Name="Strip" AfterTargets="CoreCompile" BeforeTargets="Pin" Condition="'$(Ship)' == 'true'">
+    <Exec Command="pwsh -NoProfile -File &quot;$(MSBuildThisFileDirectory)..\..\tools\release\strip.ps1&quot; -Dll &quot;@(IntermediateAssembly->'%(FullPath)')&quot;" Timeout="90000" />
+  </Target>
+  <!-- The game is given bare addresses of our fields; .NET may move them during the call. The reason and the count: tools/lab/heapcalls.ps1 -->
+  <Target Name="Pin" AfterTargets="CoreCompile" Condition="'$(Unpinned)' != 'true'">
+    <Exec Command="pwsh -NoProfile -File &quot;$(MSBuildThisFileDirectory)..\..\tools\lab\heapcalls.ps1&quot; -Pin -Dll &quot;@(IntermediateAssembly->'%(FullPath)')&quot;" Timeout="60000" />
+  </Target>
+  <Target Name="Deploy" AfterTargets="Build" Condition="'$(Deploy)' == 'true'">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ServerRoot)\BepInEx\plugins\Dhampir" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(GameRoot)\BepInEx\plugins\Dhampir" />
+    <Copy SourceFiles="@(Talk)" DestinationFolder="$(GameRoot)\BepInEx\dhampir\talk\%(RecursiveDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="links.json" DestinationFolder="$(GameRoot)\BepInEx\dhampir" SkipUnchangedFiles="true" />
+  </Target>
+  <Target Name="Hot" AfterTargets="Build" Condition="'$(Hot)' == 'true'">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ServerRoot)\BepInEx\dhampir\hot" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(GameRoot)\BepInEx\dhampir\hot" />
+    <Copy SourceFiles="@(Talk)" DestinationFolder="$(GameRoot)\BepInEx\dhampir\talk\%(RecursiveDir)" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="links.json" DestinationFolder="$(GameRoot)\BepInEx\dhampir" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

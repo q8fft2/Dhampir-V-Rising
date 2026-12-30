@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <GameRoot Condition="'$(GameRoot)' == ''">$(MSBuildThisFileDirectory)..\env\game</GameRoot>
+    <ServerRoot>$(GameRoot)\VRising_Server</ServerRoot>
+  </PropertyGroup>
+</Project>
