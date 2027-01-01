@@ -111,7 +111,7 @@
 
 ## 権利
 
-Dhampir © 2026 AthbiStudio. All rights reserved. 詳しくは [LICENSE](LICENSE.txt) と [CREDITS](CREDITS.txt) をご覧ください。インストールして遊ぶことも、動画や配信で紹介することも自由です。ファイルの再アップロードはせず、このページへのリンクを共有してください。ソースコードは公開していません。
+Dhampir © 2026 AthbiStudio. All rights reserved. 詳しくは [LICENSE](LICENSE.txt) と [CREDITS](CREDITS.txt) をご覧ください。インストールして遊ぶことも、動画や配信で紹介することも自由です。ファイルの再アップロードはせず、このページへのリンクを共有してください。MODのソースコードは [`mod/`](mod/) で公開しており、[ライセンス](LICENSE.txt) の条件が適用されます。
 
 V RisingはStunlock Studiosに、「吸血鬼ハンターD」は各権利者に帰属します。いずれの公認も受けていません。
 
