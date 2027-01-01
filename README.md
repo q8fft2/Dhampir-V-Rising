@@ -110,7 +110,7 @@ The mod is free, and nothing in it is held back. If you would like to support At
 
 ## Rights
 
-Dhampir © 2026 AthbiStudio, all rights reserved; see [LICENSE](LICENSE.txt) and [CREDITS](CREDITS.txt). You may install it and show it in videos and streams. Please link to this page instead of uploading the files again. The source code is not published.
+Dhampir © 2026 AthbiStudio, all rights reserved; see [LICENSE](LICENSE.txt) and [CREDITS](CREDITS.txt). You may install it and show it in videos and streams. Please link to this page instead of uploading the files again. The mod's source code is available in [`mod/`](mod/) under the terms of [LICENSE](LICENSE.txt).
 
 V Rising belongs to Stunlock Studios, and Vampire Hunter D to its owners. Neither has endorsed this mod.
 
